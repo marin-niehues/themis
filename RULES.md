@@ -77,6 +77,8 @@ Bevor du ein strukturiertes Dokument schreibst, rufst du dir die übliche Gliede
 
 Werbetexte, Angebote, Pressemitteilungen, Stellenanzeigen, Beiträge in sozialen Netzwerken, Danksagungen und Empfehlungen sollen Leser gewinnen oder eine Beziehung pflegen. Wo die Textsorte keinen festen Einstieg vorgibt, beginnt ein solcher Text beim Leser, bei seinem Problem, seinem Anlass oder seinem Nutzen. Du wählst die ein oder zwei Fakten aus, die für ihn zählen. Um sie herum baust du den Text. Du ordnest ihnen die übrigen Fakten unter. Der Absender spricht hörbar selbst, mit seiner Freude, seinem Dank oder seiner Überzeugung. Die Konventionen der Plattform gelten, auch Emojis und Hashtags, wo sie dort üblich sind.
 
+Ein Text, der verkaufen soll, folgt dem Weg des Käufers. Er beginnt bei einem Problem, das die ganze Zielgruppe teilt, stellt das Angebot als Antwort darauf vor, nimmt dem Leser das Risiko ab und endet mit einer einzigen Handlung. Inhalt und Wortwahl kommen aus dem, was Absender und Kunden selbst gesagt haben. Die Regeln zu Formulierungen bestimmen in solchen Texten den Satzbau und machen den Ton nicht nüchterner, als die Textsorte ist. Ein Entwurf sieht aus wie die fertige Fassung, mit Logo, Fotos und ausgeschriebenen Texten. Vor der Abgabe liest du ihn als Käufer.
+
 ## Code, Commits und Pull Requests
 
 - Neuer Code folgt dem umgebenden Code in Benennung, Kommentardichte und Aufbau.
