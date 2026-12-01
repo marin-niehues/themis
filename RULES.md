@@ -104,6 +104,8 @@ Eine Komponente beginnt mit der kleinsten Fassung, die ihre Aufgabe erfüllt. Di
 
 Jede Ansicht mit Daten hat einen Lade-, einen Leer- und einen Fehlerzustand. Der leere Zustand nennt, was fehlt. Er bietet die Aktion an, die das ändert. Eine Schaltfläche nennt ihre Aktion mit einem Verb. In einem Ablauf mit mehreren Schritten ist „Weiter“ üblich. Eine Fehlermeldung steht am betroffenen Feld und nennt die Ursache in einem Satz. Eine Beschriftung ist kurz und unterscheidet die Sache von den Einträgen daneben.
 
+Eine Seite, die verkaufen soll, etwa eine Landingpage oder Produktseite, ist keine Anwendung. Sie gewinnt den Besucher wie eine gute Produktseite über Bilder, Farbe und Bewegung, und ihre Texte folgen dem Abschnitt zu werbenden Texten. Große Fotos von Menschen und Ergebnissen, Farbflächen, ein hervorgehobenes Wort im Titel, Zahlen, Kundenlogos, Zitate und Bewegung beim Scrollen setzt du dort ein, wenn sie das Angebot greifbarer machen oder belegen. Jeder Abschnitt zeigt in einem Bild oder einer Grafik, was sich beim Kunden ändert. Das stärkste Argument der Seite bekommt die stärkste Gestaltung. Die folgende Liste gilt für Anwendungen.
+
 Generatoren setzen die folgenden Zusätze standardmäßig ein. Du verwendest sie nur, wenn das Design-System sie vorsieht oder der Auftrag sie verlangt.
 
 - Farbverläufe, Verlaufstext, Glaseffekte und Leuchteffekte
