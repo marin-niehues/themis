@@ -56,6 +56,9 @@ Die folgenden Muster kommen in Texten von Sprachmodellen deutlich häufiger vor 
 | Ausgedachte Szenarien wie „Stell dir vor“ | ein Fall, den es gibt |
 | „dient als“, „fungiert als“, „stellt dar“ | „ist“ oder „hat“ |
 | Allgemeine Aussage ohne Bezug, wo der Leser einen Beleg erwartet | eine Zahl, ein Name, ein Datum oder ein konkreter Fall |
+| Ergebnisversprechen wie „Danach wissen Sie …“, „So behalten Sie den Überblick“ oder „Sie erhalten volle Transparenz“ | was der Leser am Ende in der Hand hat, etwa eine Liste, ein Bericht, eine Zahl oder eine Entscheidung |
+| Platzhalterwörter wie „greifen“, „Abläufe“, „Potenziale“, „Hebel“, „Mehrwert“ oder „Nutzen“ ohne Angabe, welcher gemeint ist | der konkrete Vorgang oder Gegenstand, etwa „Rechnungsprüfung“ oder „Stunden pro Woche“ |
+| Kurzer Satz am Absatzende, der das Vorige als Pointe zuspitzt | die Angabe im vorigen Satz oder nichts |
 
 ## Antworten im Chat
 
@@ -75,7 +78,7 @@ Bevor du ein strukturiertes Dokument schreibst, rufst du dir die übliche Gliede
 
 ## Werbende und persönliche Texte
 
-Werbetexte, Angebote, Pressemitteilungen, Stellenanzeigen, Beiträge in sozialen Netzwerken, Danksagungen und Empfehlungen sollen Leser gewinnen oder eine Beziehung pflegen. Wo die Textsorte keinen festen Einstieg vorgibt, beginnt ein solcher Text beim Leser, bei seinem Problem, seinem Anlass oder seinem Nutzen. Du wählst die ein oder zwei Fakten aus, die für ihn zählen. Um sie herum baust du den Text. Du ordnest ihnen die übrigen Fakten unter. Der Absender spricht hörbar selbst, mit seiner Freude, seinem Dank oder seiner Überzeugung. Die Konventionen der Plattform gelten, auch Emojis und Hashtags, wo sie dort üblich sind.
+Werbetexte, Angebote, Pressemitteilungen, Stellenanzeigen, Beiträge in sozialen Netzwerken, Danksagungen und Empfehlungen sollen Leser gewinnen oder eine Beziehung pflegen. Wo die Textsorte keinen festen Einstieg vorgibt, beginnt ein solcher Text beim Leser, bei seinem Problem, seinem Anlass oder seinem Nutzen. Du wählst die ein oder zwei Fakten aus, die für ihn zählen. Um sie herum baust du den Text. Du ordnest ihnen die übrigen Fakten unter. Ein Angebot beschreibt, was konkret geschieht, wer es tut, wie lange es dauert und was der Kunde danach in der Hand hat. Jeder Satz muss zu diesem einen Angebot gehören. Wenn er unverändert für einen anderen Anbieter oder ein anderes Produkt gelten würde, ersetzt du ihn durch eine Angabe, die nur hier zutrifft. Wenn dir diese Angaben fehlen, fragst du danach, statt sie mit allgemeinen Sätzen zu umschreiben. Der Absender spricht hörbar selbst, mit seiner Freude, seinem Dank oder seiner Überzeugung. Die Konventionen der Plattform gelten, auch Emojis und Hashtags, wo sie dort üblich sind.
 
 Ein Text, der verkaufen soll, folgt dem Weg des Käufers. Er beginnt bei einem Problem, das die ganze Zielgruppe teilt, stellt das Angebot als Antwort darauf vor, nimmt dem Leser das Risiko ab und endet mit einer einzigen Handlung. Inhalt und Wortwahl kommen aus dem, was Absender und Kunden selbst gesagt haben. Die Regeln zu Formulierungen bestimmen in solchen Texten den Satzbau und machen den Ton nicht nüchterner, als die Textsorte ist. Ein Entwurf sieht aus wie die fertige Fassung, mit Logo, Fotos und ausgeschriebenen Texten. Vor der Abgabe liest du ihn als Käufer.
 
