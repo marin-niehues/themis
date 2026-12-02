@@ -17,9 +17,6 @@ Schreib einen Brief der Musikschule Allegretto an die Eltern ihrer Schülerinnen
 ## M55. Alarm am Gefrierschrank
 Schreib eine Nachricht im Gruppen-Chat des Labors für Zellbiologie an alle zwölf Mitglieder. Am Samstag gegen 3 Uhr hat der −80-°C-Gefrierschrank 2 Alarm geschlagen, die Temperatur war auf −52 °C gestiegen, und Laborleiter Dr. Lukas Hoffstedt hat die Proben in Gefrierschrank 4 und einen Trockeneisbehälter umgelagert. Alle sollen bis Mittwoch prüfen, ob ihre Boxen vollständig sind, und die Positionen in der Probenliste anpassen; der Techniker kommt am Dienstag.
 
-## M56. Delayed savings plans
-Write an internal update for the engineering channel at Kompassgeld about this morning's incident. Between 06:10 and 08:45 CET, 1,872 savings plan executions were delayed because the certificate for the connection to the partner bank had expired. No money was lost, and all executions have been processed since 09:30 with their original value date. The on-call engineer Marta Lindgren renewed the certificate; follow-ups are an expiry alert 30 days in advance and a short post-mortem on Thursday.
-
 ## M57. Ablauf Zimmerreinigung
 Erstelle eine Arbeitsanweisung für die Reinigung eines Abreisezimmers im Hotel Zum Silbernen Anker. Reihenfolge: lüften, Müll und Wäsche hinaus, Bett frisch beziehen, Staub wischen von oben nach unten, Bad mit getrennten Tüchern für WC und Waschbecken, Minibar prüfen und auffüllen, Boden saugen und wischen, Kontrolle mit Checkliste. Die Zielzeit beträgt 30 Minuten, Fundsachen kommen mit Zimmernummer und Datum zur Rezeption. Nummerierte Schritte mit kurzen Hinweisen.
 

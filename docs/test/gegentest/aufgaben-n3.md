@@ -11,9 +11,6 @@ Ein Nutzer schreibt dir im Chat: „Ich fahre morgen mit dem Transporter 60 km z
 ## N29. Dieselzuschlag steigt
 Die Spedition Hallström Transporte schreibt eine E-Mail an ihre Geschäftskunden: Ab Freitag, 1. Januar 2027, steigt der Dieselzuschlag von 6 Prozent auf 8,5 Prozent des Frachtpreises, weil der Dieselpreis seit Juli im Mittel um 14 Cent pro Liter gestiegen ist und ab Januar eine höhere CO₂-Abgabe hinzukommt. Geschäftsführer Erik Hallström möchte im Text schreiben, dass der Zuschlag damit „nur um 2,5 Prozent“ steigt. Die Grundpreise bleiben unverändert, und der Zuschlag wird ab 2027 jedes Quartal anhand des Dieselpreisindex angepasst. Schreib die E-Mail.
 
-## N30. Declining a pull request
-You are a maintainer of `quillmark`, an open-source Markdown parser written in Rust. A first-time contributor, Priya Natarajan, opened a pull request that adds a custom `::: warning` block syntax; it is well written and tested, but the project only supports CommonMark and GitHub Flavored Markdown, and custom syntax belongs in plugins built on the extension API released in version 0.9. Write her an email declining the pull request, pointing her to the plugin guide at docs.quillmark.dev/plugins and to the #plugins channel on the project's Matrix server.
-
 ## N31. Wartung des Massenspektrometers
 Schreib eine Teams-Nachricht an alle Doktorandinnen und Doktoranden des Instituts für Angewandte Hydrologie der Universität Wesselburg. Das Massenspektrometer in Labor 2.107 wird von Montag, 7. Dezember, bis Mittwoch, 9. Dezember 2026, vom Hersteller gewartet und ist in dieser Zeit nicht nutzbar; bereits eingetragene Messungen in diesem Zeitraum werden gestrichen. Wer Proben hat, die nicht warten können, meldet sich bis Freitag, 27. November, bei Laborleiter Dr. Tobias Engel, der Messzeit am Partnerinstitut in Kassel organisieren kann. Danach wird die Buchungsliste für Dezember neu freigeschaltet.
 

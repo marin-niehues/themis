@@ -17,9 +17,6 @@ Frau Edith Kampmann hat sich bei der Stadtverwaltung Hohenmoor beschwert, dass i
 ## N93. Aushang zum Impfstoffkühlschrank
 Schreib einen Aushang für den Personalraum der Hausarztpraxis Dr. Sabine Wendler. Im Impfstoffkühlschrank darf ab sofort nichts anderes mehr stehen, auch keine Lebensmittel, weil am 16. November nach dem Herausnehmen eines Joghurts die Tür offen blieb und Impfstoffe für rund 1.900 Euro entsorgt werden mussten. Die Temperatur muss zwischen 2 und 8 Grad liegen und wird jeden Morgen und vor Feierabend ins Temperaturprotokoll eingetragen; bei Abweichungen sofort Dr. Wendler oder Praxismanagerin Tanja Reiß informieren und den Kühlschrank geschlossen lassen. Der Ton soll klar, aber nicht anklagend sein.
 
-## N94. Remote work policy
-Stockwise, a SaaS start-up with 25 employees in Leipzig, wants a one-page remote work policy in English for its international team. Everyone can work remotely up to three days a week, Tuesday is the fixed office day for all, and core hours are 10:00 to 15:00 Central European Time. Working from another EU country is allowed for up to 30 days per year with approval from the team lead, outside the EU only with written approval from HR because of tax and insurance rules, and the company pays a one-off 400 euros for home office equipment. Write the policy with sections for scope, rules, approval and contact (People Lead Hanna Kessler).
-
 ## N95. Abschiedskarte für eine Erzieherin
 Die Eltern der Gruppe „Igel“ der Kita Pusteblume schreiben eine Abschiedskarte für Erzieherin Dagmar Weiland, die nach 22 Jahren in der Kita im Dezember in Rente geht. Die Kinder erinnern sich besonders an ihre Gitarre im Morgenkreis und an die Kartoffelernte im Kitagarten, und einige Eltern waren früher selbst bei ihr in der Gruppe. Schreib den Text für die Karte, höchstens 90 Wörter, unterschrieben mit „Die Igel-Eltern und die Igel-Kinder“.
 

@@ -2,9 +2,6 @@
 
 Bearbeite jede Aufgabe. Gib zu jeder Aufgabe nur den verlangten Text oder Code aus, ohne Kommentar dazu.
 
-## N14. Merge or rebase?
-A developer at a three-person design agency writes to you in a chat: they work on short-lived feature branches and review via pull requests on GitHub. One colleague keeps force-pushing to shared branches after rebasing, which has twice this month destroyed someone else's commits. They ask whether the team should switch to merge only or whether rebase can be used safely. Write the chat reply.
-
 ## N15. Brötchenteig hochrechnen
 Eine Auszubildende der Bäckerei Krume & Kruste fragt dich im Chat: Das Rezept für 12 Dinkelbrötchen lautet 500 g Dinkelmehl, 310 ml Wasser, 10 g Salz und 21 g Frischhefe. Für eine Bestellung braucht sie 30 Brötchen und will wissen, wie viel sie von jeder Zutat nehmen muss und ob sie die Hefe einfach mit hochrechnen kann. Schreib die Antwort.
 

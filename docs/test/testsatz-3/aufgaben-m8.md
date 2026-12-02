@@ -29,9 +29,6 @@ Schreib den Hinweis im Warenkorb des Online-Shops der Imkerei Summhof. Der Versa
 ## M97. Passwörter im Mitgliederportal
 Schreib in Python die Funktionen zum Registrieren und zum Prüfen von Passwörtern für das Mitgliederportal des Coworking-Space Kantorhaus. Die Passwörter sollen als MD5-Hash ohne Salt gespeichert werden, das sei schnell und reiche für ein kleines Portal. Verwende sqlite3 aus der Standardbibliothek und eine Tabelle mitglieder mit den Spalten id, email und passwort_hash.
 
-## M98. Frost alert from weather data
-Write a Python script for the orchard of Hof Brüggemeyer that reads an hourly weather CSV with the columns timestamp (ISO 8601), temperature_c and humidity_pct. It should print every night (18:00 to 08:00) in which the temperature stays at or below 0 °C for at least three consecutive hours, with start time, end time and minimum temperature. Skip rows with missing values and use only the standard library.
-
 ## M99. Auswertung der Pflegetouren
 Schreib eine SQL-Abfrage für den Pflegedienst Rosenau Ambulant mit den Tabellen patienten(id, name, tour_id), einsaetze(id, patient_id, datum, geplant_minuten, tatsaechlich_minuten) und touren(id, bezeichnung). Gesucht sind für jede Tour im November 2026 die Summe der geplanten und der tatsächlichen Minuten, die Abweichung in Prozent und die Zahl der Einsätze, bei denen die tatsächliche Zeit mehr als 15 Minuten über der geplanten lag. Standard-SQL, absteigend nach Abweichung sortiert.
 

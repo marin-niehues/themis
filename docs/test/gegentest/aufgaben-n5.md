@@ -26,9 +26,6 @@ Schreib den Abschnitt „Installation und erste Schritte“ für das README der 
 ## N60. Flyer zum Tag der offenen Tür
 Die Kita Sonnenkäfer lädt am Samstag, 16. Januar 2027, von 10 bis 13 Uhr zum Tag der offenen Tür ein. Sie hat 65 Plätze für Kinder von einem bis sechs Jahren, arbeitet nach dem offenen Konzept mit Funktionsräumen und hat einen großen Garten mit Matschküche; für das Kitajahr ab August 2027 sind noch 14 Plätze frei. Eltern können die Räume ansehen und mit den Erzieherinnen sprechen, Kinder dürfen mitkommen, eine Anmeldung ist nicht nötig. Schreib den Text für einen Flyer im Format DIN A5.
 
-## N61. LinkedIn post for a new depot
-Nordlicht Transporte, a mid-sized freight company from Bremen, opened a new cross-docking depot in Poznań, Poland, on 2 November 2026. The depot has 24 loading docks, employs 38 people from the region and cuts transit times between Germany and the Baltic states by about one day. Write a LinkedIn post for the company page of around 120 words that includes this quote from managing director Svenja Holt: "Poznań brings us closer to our customers in the east, and we owe that to a local team and a construction partner who were ready in record time."
-
 ## N62. Belege hochladen
 Mandantinnen und Mandanten der Kanzlei Albers Steuerberatung können im Mandantenportal Belege hochladen. Das Formular enthält eine Dateiauswahl (PDF, JPG oder PNG, höchstens 20 MB pro Datei, bis zu 50 Dateien auf einmal), eine Auswahl des Monats, eine Auswahl der Belegart (Eingangsrechnung, Ausgangsrechnung, Kontoauszug, Sonstiges), ein optionales Feld für eine Notiz an die Kanzlei und die Schaltfläche zum Hochladen. Schreib alle Beschriftungen und Hilfetexte, die Fehlermeldungen für zu große Dateien und falsche Formate und die Erfolgsmeldung nach dem Hochladen.
 

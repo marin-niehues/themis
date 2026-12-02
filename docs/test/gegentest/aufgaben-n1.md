@@ -32,11 +32,5 @@ Die Direktorin des Stadtmuseums Rotenfels, Dr. Miriam Achterberg, hält eine Red
 ## N10. Termin schon vergeben
 Die Fahrradwerkstatt Speiche & Kette hat eine Online-Terminbuchung. Wenn zwei Kunden gleichzeitig denselben Termin wählen, bekommt der zweite beim Absenden eine Fehlermeldung; sein Formular bleibt ausgefüllt, und ihm werden die drei nächsten freien Termine angezeigt. Schreib die Fehlermeldung mit Überschrift, einem kurzen Erklärungssatz und der Beschriftung der Schaltfläche, mit der er einen der vorgeschlagenen Termine übernimmt.
 
-## N11. Onboarding for a warehouse app
-Stockwise is a SaaS start-up from Leipzig that sells a stock management app for small warehouses. Write the copy for three onboarding screens shown after sign-up: connecting a barcode scanner (USB or Bluetooth), importing existing items from a spreadsheet, and inviting team members, who can be given the roles Viewer, Picker or Admin. Each screen needs a headline of at most six words, one or two sentences of body text and a button label, and the last screen also needs a "Skip for now" option.
-
 ## N12. Öffnungszeiten der Bäckerei prüfen
 Schreib eine Python-Funktion `ist_geoeffnet(zeitpunkt: datetime) -> bool` für die Website der Bäckerei Morgenrot. Öffnungszeiten: Montag bis Freitag 6:30 bis 18:00 Uhr, Samstag 6:30 bis 13:00 Uhr, Sonntag 8:00 bis 11:00 Uhr; an Tagen, die in der Menge `RUHETAGE` (Menge von `date`-Objekten) stehen, ist geschlossen. Die Endzeit selbst gilt schon als geschlossen. Füge Typangaben und einen kurzen Docstring hinzu.
-
-## N13. Commit message for a week number fix
-You maintain the open-source Python library `datetrail`, which computes ISO week numbers. Write the commit message for this fix: `iso_week()` returned week 53 instead of week 1 for 31 December 2024, because the code assumed that the first week of a year always starts on 1 January. The fix derives the week from the Thursday of the same week, as ISO 8601 requires, and adds tests for the years 2020, 2024 and 2026; it closes issue #412. Use a subject line under 72 characters and a wrapped body.

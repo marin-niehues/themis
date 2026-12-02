@@ -5,9 +5,6 @@ Bearbeite jede Aufgabe. Gib zu jeder Aufgabe nur den verlangten Text oder Code a
 ## N40. Kette im Winter pflegen
 Ein Kunde schreibt im Chat der Fahrradwerkstatt Speiche & Kette: Er fährt täglich 15 km zur Arbeit, auch im Winter bei Nässe und Streusalz, und seine Kette quietscht nach zwei Wochen wieder, obwohl er sie mit Sprühöl aus dem Baumarkt behandelt. Er fragt, wie oft er die Kette reinigen und schmieren soll und welches Mittel besser geeignet ist. Schreib die Antwort.
 
-## N41. Percent or percentage points
-The owner of a small tea web shop writes to you in a chat: last quarter, 2 out of every 100 visitors bought something, this quarter it was 3 out of 100. Her marketing freelancer reports this as "a 1% increase in conversion", and she wants to write "conversion up 1%" in her newsletter to investors. Write the reply explaining whether that is correct and how she should phrase it.
-
 ## N42. Heizkostenabrechnung mit Nachzahlung
 Die Hausverwaltung Petersen & Kühn schreibt an Frau Gülsen Arslan, Fliederweg 4, Wohnung 7, wegen der Heizkostenabrechnung für 2025. Sie hat 12 Monate je 85 Euro vorausgezahlt, also 1.020 Euro; die tatsächlichen Kosten betragen 1.243,60 Euro, die Nachzahlung von 203,60 Euro ist bis 15. Januar 2027 zu überweisen. Grund für die höheren Kosten ist der gestiegene Gaspreis, deshalb steigt die monatliche Vorauszahlung ab Februar 2027 auf 105 Euro. Die Abrechnung liegt als Anlage bei, Fragen beantwortet Sachbearbeiter Henning Kühn unter 0421 66 30 19. Schreib den Brief.
 
@@ -31,9 +28,6 @@ Das Team der Hausarztpraxis Dr. Sabine Wendler schreibt eine Glückwunschkarte a
 
 ## N49. Push-Mitteilungen zur Sendungsverfolgung
 Die Spedition Nordlicht Transporte bietet Empfängern eine App zur Sendungsverfolgung. Schreib Push-Mitteilungen (Titel bis 40 Zeichen, Text bis 120 Zeichen) für vier Ereignisse: Die Sendung ist ins Zustellfahrzeug geladen, mit voraussichtlichem Zeitfenster; der Fahrer ist noch etwa 15 Minuten entfernt; die Zustellung war nicht möglich, weil niemand angetroffen wurde, neuer Versuch am nächsten Werktag; die Sendung wurde zugestellt und von einer namentlich genannten Person angenommen. Verwende Platzhalter in geschweiften Klammern, etwa {zeitfenster}.
-
-## N50. Scanner error messages
-Stockwise's warehouse app shows error messages when scanning goes wrong. Write the text for four cases: the barcode is not in the item list; the scanned item belongs to a different storage location than the one being picked; the Bluetooth scanner has disconnected; the same item was scanned twice within one second, which is probably a double scan. Each message needs a short title, one sentence of explanation and the labels of the buttons the user can choose from.
 
 ## N51. Docstring für den Sonnenaufgang
 Schreib einen Docstring im Google-Stil für diese Funktion aus der Open-Source-Bibliothek `sternwarte`, die astronomische Daten berechnet: `def sonnenaufgang(datum: date, breite: float, laenge: float, hoehe_m: float = 0.0) -> datetime | None`. Sie liefert den Zeitpunkt des Sonnenaufgangs in UTC; `breite` und `laenge` sind in Dezimalgrad angegeben (Norden und Osten positiv), und `hoehe_m` korrigiert den Horizont für Beobachter über dem Meeresspiegel. Bei Polarnacht oder Mitternachtssonne gibt sie `None` zurück, bei Breiten außerhalb von -90 bis 90 wirft sie `ValueError`. Gib nur den Docstring aus.

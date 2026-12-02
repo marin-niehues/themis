@@ -34,6 +34,3 @@ Die Stadtverwaltung Hohenmoor bietet die Anmeldung des Wohnsitzes online an. Sch
 
 ## N75. Relative Zeitangaben
 Schreib eine JavaScript-Funktion `relativeZeit(datum, jetzt = new Date())` für das Projekt-Tool der Agentur Studio Kranich, die deutsche Angaben wie „gerade eben“ (unter einer Minute), „vor 5 Minuten“, „vor 1 Stunde“, „gestern“ und „vor 3 Tagen“ liefert; ab sieben Tagen erscheint das Datum im Format „12. Nov. 2026“. Achte auf Singular und Plural und darauf, dass „gestern“ nach Kalendertag gilt und nicht nach 24 Stunden. Verwende `Intl.DateTimeFormat` für das Datum und keine externen Bibliotheken.
-
-## N76. Visitors per weekday
-The Stadtmuseum Rotenfels exports its ticket sales as a list of tuples `(timestamp: datetime, tickets: int)`. Write a Python function `visitors_by_weekday(sales)` that returns a dict mapping English weekday names, from Monday to Sunday in that order, to the total number of tickets, with 0 for days without sales; the museum is closed on Mondays, but the function must not assume that. Add type hints and three short pytest tests.

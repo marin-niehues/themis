@@ -11,9 +11,6 @@ Eine Masterstudentin im Labor für Zellbiologie des Instituts für Angewandte Me
 ## M41. Kostenvoranschlag überschritten
 Schreib eine E-Mail der Kfz-Werkstatt Brandl an Frau Annika Seidel zu ihrem Kombi mit dem Kennzeichen KT-AS 412. Der Kostenvoranschlag für Bremsbeläge und Bremsscheiben vorn lag bei 680 Euro; bei der Arbeit zeigte sich, dass eine Bremsleitung hinten stark korrodiert ist und ersetzt werden muss, wodurch der Gesamtbetrag voraussichtlich auf 910 Euro steigt. Ohne ihre Freigabe arbeitet die Werkstatt nicht weiter; mit Freigabe bis 12 Uhr ist das Auto heute um 17 Uhr fertig.
 
-## M42. Coworking invoice
-Write an email from the Kantorhaus coworking space to its member Daniel Okafor, who has booked a fixed desk from January to March 2027. The price is €240 per month, so the invoice for the quarter totals €760, payable within 14 days by bank transfer. Mention that his desk number is 2.14, that his key card has been extended to 31 March 2027, and that he can book meeting rooms for up to four hours per month at no extra cost.
-
 ## M43. Neujahrsfeier und Rezeption
 Schreib eine Nachricht an das Rezeptionsteam des Hotels Zum Silbernen Anker. Die Neujahrsfeier für das Personal ist am Sonntag, 10. Januar 2027, ab 19 Uhr im Restaurant, die Rezeption muss trotzdem besetzt sein. Marek und Lina übernehmen die Spätschicht bis 23 Uhr und bekommen dafür je einen zusätzlichen freien Tag. Wer mit ihnen tauschen möchte, meldet sich bis Freitag bei Empfangschef Florian Bach.
 
@@ -34,6 +31,3 @@ Schreib den Hinweis zu Stornogebühren, der im Buchungsprozess des Reisebüros S
 
 ## M49. Plattenleser auswerten
 Schreib ein Python-Skript für das Institut für Angewandte Membranforschung, das die CSV-Datei eines Plattenlesers mit den Spalten well (A1 bis H12), probe und extinktion einliest. Es soll je Probe Mittelwert, Standardabweichung und Anzahl ausgeben, Wells mit leerer oder nicht numerischer Extinktion überspringen und am Ende melden, wie viele Zeilen übersprungen wurden. Nur Standardbibliothek, der Dateiname kommt als Kommandozeilenargument.
-
-## M50. XP curve
-Write a static C# method for the game studio Pixelmühle that returns the total XP needed to reach a given level in "Ruins of Askaron". The XP needed to go from level n to level n+1 is 100 * n^1.5, rounded down to a whole number; level 1 requires 0 XP, and the maximum level is 60. Throw an ArgumentOutOfRangeException for levels outside 1 to 60 and add XML doc comments.

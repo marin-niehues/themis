@@ -76,7 +76,7 @@ Claude hat dieselben Aufgaben am 24. November 2026 einmal ohne und einmal mit th
 
 </details>
 
-In einem Test mit 100 Aufgaben aus allen Textsorten, die meisten davon auf Deutsch, war der Text mit themis in 60 Aufgaben besser, in 9 schlechter und in 31 gleich gut. Eine zweite Claude-Instanz hat die Fassungen dafür blind verglichen. Aufgaben, Prüfanleitung und alle Ergebnisse stehen in [docs/test](docs/test).
+Mit den Aufgaben, der Prüfanleitung und dem Skript in [docs/test](docs/test) lässt sich prüfen, ob eine Änderung an den Regeln die Texte besser macht.
 
 ## Was in den Regeln steht
 

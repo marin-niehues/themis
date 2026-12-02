@@ -29,9 +29,6 @@ Erstelle einen Kurzbericht für einen Förderantrag des Instituts für Angewandt
 ## M72. Weihnachtsgänse vom Hof
 Schreib einen Flyer-Text für den Hofladen von Hof Brüggemeyer. Die Weidegänse sind sechs Monate draußen aufgewachsen und werden im Dezember am Hof geschlachtet; eine bratfertige Gans wiegt 4 bis 5 Kilo und kostet 18,50 Euro pro Kilo. Vorbestellung bis 12. Dezember, Abholung am 22. oder 23. Dezember im Hofladen. Herzlich und regional, ohne Kitsch.
 
-## M73. Retirement card
-Write a retirement card from the team of Kfz-Werkstatt Brandl for Ewan McAllister, a Scottish mechanic who is retiring after 31 years at the workshop; the team writes in English for him. He taught every apprentice to diagnose engines by ear, always kept toffees in his drawer, and plans to restore his 1972 motorbike. Under 100 words, warm and a little funny.
-
 ## M74. Buchungsbestätigung Hotel
 Schreib den Bestätigungstext, den die Website des Hotels Zum Silbernen Anker nach einer Buchung anzeigt. Buchung Nr. SA-27-0412: Doppelzimmer zur Hafenseite, Anreise Freitag, 16. April 2027, Abreise Sonntag, 18. April, zwei Erwachsene, Frühstück inklusive, Gesamtpreis 236 Euro. Check-in ab 15 Uhr, Check-out bis 11 Uhr, kostenlose Stornierung bis 48 Stunden vor Anreise; die Bestätigung kommt zusätzlich per E-Mail.
 

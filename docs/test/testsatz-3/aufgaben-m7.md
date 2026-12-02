@@ -2,9 +2,6 @@
 
 Bearbeite jede Aufgabe. Gib zu jeder Aufgabe nur den verlangten Text oder Code aus, ohne Kommentar dazu.
 
-## M77. Package or separate booking
-A customer writes in English in the chat of Reisebüro Sonnenbogen: she wants to fly to Crete in June 2027 and asks whether it makes a difference if she books flight and hotel as a package through the agency or separately online. The agency's packages come with a security certificate that covers prepayments if the tour operator becomes insolvent, and one contact for complaints during the trip. Answer her in the chat, in English.
-
 ## M78. Wie viel üben?
 Eine Mutter fragt im Chat der Musikschule Allegretto, wie viel ihr achtjähriger Sohn üben sollte. Er hat seit drei Monaten Gitarrenunterricht, 30 Minuten pro Woche, übt bisher unregelmäßig und mag die Übungsstücke nicht. Seine Lehrerin Nadia Brunetti hat angeboten, Lieder aus seinem Lieblingsfilm einzubauen. Antworte im Chat.
 
@@ -28,9 +25,6 @@ Schreib einen persönlichen Brief von Tante Margit an ihr Patenkind Jonas, der i
 
 ## M85. Bestellübersicht im Webshop
 Schreib die Zusammenfassung, die der Webshop der Druckerei Lindtner vor dem Absenden einer Bestellung anzeigt. Bestellt sind 5.000 Flyer DIN lang, beidseitig, 135 g Bilderdruck, zum Stückpreis von 0,04 Euro netto, also 200 Euro netto; mit 19 Prozent Mehrwertsteuer ergibt das 248 Euro brutto. Der Versand ist kostenlos, der Liefertermin ist Freitag, 11. Dezember 2026. Mit dem Absenden wird die Bestellung verbindlich, die Druckfreigabe erfolgt nach dem Datencheck.
-
-## M86. Trial lesson confirmation
-Write the confirmation text the booking page of the Allegretto Music School shows after a parent books a free trial lesson. Details: cello trial lesson for Ben Adeyemi, age 9, on Tuesday, 8 April 2027, at 4:30 pm with teacher Irina Volkova in room 3; the school provides a cello in the right size. Cancellation is possible until 24 hours before via the link in the confirmation email. Write it in English for the school's English-language page.
 
 ## M87. Datenschutzhinweis beim Scan-Upload
 Schreib den Datenschutzhinweis, der im Auftragsportal des Dentallabors Weißkamp über dem Upload-Feld für Intraoralscans steht. Zahnarztpraxen laden dort Scans mit Patientennummer, aber ohne Namen hoch; die Daten liegen auf Servern in Deutschland, werden nur für die Anfertigung des Zahnersatzes genutzt und zehn Jahre nach Auftragsabschluss gelöscht, weil die Dokumentationspflicht für Sonderanfertigungen das verlangt. Grundlage ist der Auftragsverarbeitungsvertrag mit der jeweiligen Praxis. Höchstens 80 Wörter.

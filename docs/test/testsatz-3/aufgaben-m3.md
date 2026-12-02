@@ -29,9 +29,6 @@ Schreib einen Plakattext für den Vorspielabend der Musikschule Allegretto am Fr
 ## M35. Terminbestätigung Tierarzt
 Schreib die Bestätigung, die nach einer Online-Terminbuchung bei der Tierarztpraxis Dr. Hellwig angezeigt wird. Termin: Mittwoch, 16. Dezember 2026, 15:20 Uhr, Jahresimpfung für den Hund Bruno bei Dr. Saskia Hellwig. Impfpass mitbringen und den Hund angeleint lassen; eine Absage ist bis 24 Stunden vorher kostenlos, danach werden 15 Euro Ausfallgebühr berechnet.
 
-## M36. Transfer limit exceeded
-Write the error message the Kompassgeld app shows when a user tries to send a transfer of €1,250.00 while the daily transfer limit is €1,000.00 and nothing has been used today. The user can send up to €1,000.00 now and the rest tomorrow (the limit resets at midnight, Berlin time), or raise the limit under Settings › Limits, which takes effect after 24 hours. Include a title, body text and button labels.
-
 ## M37. Zimmerbelegung prüfen
 Schreib eine Python-Funktion für das Hotel Zum Silbernen Anker, die prüft, ob ein Zimmer für einen gewünschten Zeitraum frei ist. Eingabe sind die bestehenden Buchungen als Liste von Tupeln (anreise, abreise) mit datetime.date sowie die gewünschte Anreise und Abreise; der Abreisetag einer Buchung darf der Anreisetag der nächsten sein. Ungültige Zeiträume, bei denen die Abreise nicht nach der Anreise liegt, sollen einen ValueError auslösen. Schreib ein paar pytest-Tests dazu.
 

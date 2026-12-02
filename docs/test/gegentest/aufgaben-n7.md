@@ -11,9 +11,6 @@ Die Leiterin einer Kita fragt dich im Chat: Sie hat in Excel eine Liste mit 70 K
 ## N79. Fehlende Unterlagen für die Steuererklärung
 Die Steuerkanzlei Voss & Partner schreibt an das Ehepaar Ingrid und Thomas Feldmann wegen der Einkommensteuererklärung 2025. Es fehlen noch die Bescheinigung über die Riester-Beiträge, die Nebenkostenabrechnung 2025 der vermieteten Wohnung in der Schillerstraße und die Rechnung samt Zahlungsnachweis für die Dachreparatur, für die eine Steuerermäßigung für Handwerkerleistungen beantragt werden soll. Die Unterlagen werden bis Freitag, 18. Dezember 2026, gebraucht, damit die Erklärung noch vor dem Jahreswechsel eingereicht werden kann, entweder über das Mandantenportal oder per Post. Ansprechpartnerin ist Steuerfachwirtin Denise Albrecht; schreib den Brief.
 
-## N80. Reply to a complaint
-The Trattoria Da Rocco received an email from a guest, Mr Graham Whitfield, who visited with a group of six on Friday, 14 November 2026. He complains that they waited 50 minutes for their main courses and that the risotto was served lukewarm. Owner Rocco Ferrante wants to reply that two cooks were off sick that evening, which is no excuse, that the risotto should have gone back to the kitchen, and that he would like to invite the group for dessert and drinks on their next visit. Write the reply email in English.
-
 ## N81. Einteilung für den Winterdienst
 Schreib eine Teams-Nachricht von Hausmeister-Koordinator Stefan Grabowski an die vier Hausmeister der Hausverwaltung Petersen & Kühn. Ab 1. Dezember gilt die Räum- und Streupflicht werktags ab 7 Uhr und an Sonn- und Feiertagen ab 9 Uhr, jeweils bis 20 Uhr; eingeteilt sind Kalinowski für den Fliederweg, Brauer für die Lindenallee und Yıldız für die Marktstraße, Hoffmann springt ein. In der Wohnanlage Fliederweg ist Streusalz verboten, dort nur Splitt verwenden, und jeder Einsatz kommt mit Uhrzeit ins Räumbuch, weil die Verwaltung das bei Unfällen nachweisen muss.
 
