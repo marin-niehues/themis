@@ -24,38 +24,8 @@ Rösterei Kornfeld
 
 ## R3
 
-Most AI pilots don't stall because of the model. They stall because nobody owns the data the model needs.
-
-In three of the last five companies I worked with, that was the reason. The pilot looked fine in the demo. Then it needed real data, and the question "Who is responsible for this?" was met with silence.
-
-Without an owner, nobody fixes the gaps, nobody approves access, and nobody decides what "correct" means. So the project waits. And then it quietly ends.
-
-Before your next pilot, ask one question first: for every data source this needs, who is the person who can say yes and fix it when it's wrong?
-
-If there's no name, that's where you start.
-
-## R4
-
-Fix UnicodeEncodeError in CSV export for names with emoji
-
-The export opened the output file with the system default encoding, so
-a customer name containing an emoji raised a UnicodeEncodeError and the
-export crashed. Open the file with encoding="utf-8" instead.
-
-Add a test that exports a customer whose name contains an emoji.
-
-## R5
-
 Überschrift: Noch keine gespeicherten Berichte
 
 Text: Hier finden Sie Berichte, die Sie gespeichert haben. Öffnen Sie einen Bericht und klicken Sie in der Berichtsansicht auf „Speichern“.
 
 Schaltfläche: Zu den Berichten
-
-## R6
-
-Hi there,
-
-This month's issue is about what happens when the pager goes off. We talked to an engineering manager about on-call rotations: how to set them up and how to keep them sustainable for the team. You'll also find a template for incident reviews that you can copy and use with your team right away, plus three links worth your time.
-
-As always, hit reply and tell me what you'd like to read about next.

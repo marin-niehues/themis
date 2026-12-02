@@ -61,22 +61,6 @@ Für Deutsch gibt es keine Korpusstudie, nur Journalismus und Anbieter-Blogs. Di
 
 Quellen: https://www.giga.de/artikel/mit-diesen-floskeln-lassen-sich-chatgpt-ki-texte-erkennen/ (223 Floskeln, unbelegt), https://t3n.de/news/ki-texte-erkennen-5-anzeichen-die-dir-verraten-ob-ein-chatbot-am-werk-war-1745388/, https://www.strato.de/homepage-baukasten/ki-texte-erkennen/, https://www.pangram.com/de/blog/walking-through-ai-phrases, https://coachway.io/de/chatgpt-texte-menschlich-umschreiben/
 
-### Englische Texte
-
-Vom 23. bis zum 24. November 2026 hatte `RULES.md` einen eigenen Abschnitt für englische Texte. Der letzte Absatz hier beschreibt, warum er zurückgenommen wurde. Vorher galt dort nur der allgemeine Satz, die entsprechenden englischen Muster ebenso zu meiden. In Tests schrieb Claude englische Texte dann mit durchgezogenen Bildern, gespiegelten Satzpaaren, Pointen am Absatzende, einer Frage an die Leser am Ende von Beiträgen und Wendungen, die aus dem Deutschen übertragen sind.
-
-Die Muster stammen aus drei offenen Sammlungen. Die Wikipedia-Seite des WikiProject AI Cleanup ist die umfangreichste. Daraus kommen die typischen Wörter, „serves as“ statt „is“, die angehängten Satzteile mit „-ing“, die Aufwertungen und die unbestimmten Quellen. stop-slop liefert die Ankündigungen, die Nachdruck-Formeln, den Jargon und die Regel gegen viele kurze Sätze hintereinander. no-ai-slop liefert die scheinbaren Enthüllungen, die wechselnden Bezeichnungen und die Pointe am Schluss. Übernommen sind nur Muster und einzelne Beispielwörter, keine Texte. Die Zeilen zu Übertragungen aus dem Deutschen und zur Frage an die Leser stammen aus den eigenen Tests.
-
-Ein erster Versuch hat die neuen Muster als reine Verbote in die deutsche Tabelle geschrieben und für alle Sprachen gelten lassen. Die Texte wurden davon flacher und verloren im blinden Vergleich deutlich gegen die alte Fassung. Der eigene Abschnitt gibt deshalb zu jedem Muster einen Ersatz vor, der den Gedanken erhält.
-
-Quellen: https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing (CC BY-SA 4.0), https://github.com/hardikpandya/stop-slop (MIT), https://github.com/petergyang/no-ai-slop (MIT)
-
-In einem zweiten Schritt wurden alle drei Quellen vollständig gelesen und Muster für Muster mit `RULES.md` abgeglichen. Es ergaben sich 150 Einträge. Jeder war damals umgesetzt oder schon abgedeckt, mit Ausnahme von drei Wikipedia-Einträgen, die sich nicht auf Texte von Claude Code übertragen lassen. Harte Verbote aus stop-slop, etwa „kein Passiv“ oder „keine Aufzählung mit drei Punkten“, standen in abgeschwächter Form in der Datei. Die vollständige Zuordnung steht in `docs/quellen-abgleich.md`.
-
-Der erste Einbau machte englische Texte dünner und kühler. Ein Test in Teilen zeigte, dass die erweiterte englische Tabelle daran nicht beteiligt war. Verantwortlich waren vier Sätze außerhalb der Tabellen: ein fester erster Satz nach der Anrede, ein Verbot, Selbstverständliches zu erklären, strenge Regeln für Fettdruck und Überschriften sowie ein Übertragbarkeitstest, der zum Erfinden von Details einlud. Diese Sätze wurden so umformuliert, dass das Anliegen der Quelle erhalten bleibt.
-
-Am 24. November 2026 wurden der englische Abschnitt und der vollständige Abgleich wieder zurückgenommen. `RULES.md` gilt seitdem wieder für deutsche Texte. In einem blinden Vergleich mit Claude ohne Regeln brachte der englische Teil keinen Vorsprung. Die englischen Texte wirkten auch mit Regeln noch generiert. Die Beschreibung oben bleibt als Herleitung stehen.
-
 ## 4. Code
 
 Muster mit breitem Konsens (fünf und mehr unabhängige Quellen, darunter Claude Codes eigener Systemprompt):

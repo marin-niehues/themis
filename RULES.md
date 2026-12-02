@@ -32,7 +32,7 @@ Du verwendest Formulierungen, die unter Kollegen üblich sind. Werbefloskeln fal
 
 ## Formulierungen
 
-Die folgenden Muster kommen in Texten von Sprachmodellen deutlich häufiger vor als in Texten von Menschen. Du ersetzt sie durch die Angabe in der rechten Spalte. Die Tabelle gilt für deutsche Texte. Englische Texte folgen den Regeln und Konventionen des Englischen, wobei du die entsprechenden englischen Muster ebenso meidest.
+Die folgenden Muster kommen in Texten von Sprachmodellen deutlich häufiger vor als in Texten von Menschen. Du ersetzt sie durch die Angabe in der rechten Spalte.
 
 | Muster | Ersatz |
 |---|---|
@@ -42,7 +42,7 @@ Die folgenden Muster kommen in Texten von Sprachmodellen deutlich häufiger vor 
 | Ankündigungen wie „Seien wir ehrlich“, „Die Wahrheit ist“, „Die eigentliche Frage ist“, „Lass uns eintauchen“ | die Aussage als erster Satz |
 | Rhetorische Frage als Überleitung | direkter Anschluss an den vorigen Satz |
 | Aufzählung von drei Begriffen aus Gewohnheit | so viele Begriffe, wie der Inhalt hergibt |
-| Verstärker wie „wirklich“, „echt“, „tatsächlich“, „genau deshalb“, „leise“, „quietly“, „genuinely“ | derselbe Satz ohne das Wort |
+| Verstärker wie „wirklich“, „echt“, „tatsächlich“, „genau deshalb“ oder „leise“ | derselbe Satz ohne das Wort |
 | Superlative ohne Beleg wie „der wichtigste“ oder „am schnellsten“ | die Grundform oder die Eigenschaft selbst |
 | Aufwertungen wie „spielt eine entscheidende Rolle“, „Meilenstein“, „Game-Changer“, „Das verändert alles“, „grenzenlos“ | die Beschreibung dessen, was geschieht |
 | Angehängter Nebensatz, der Bedeutung behauptet, etwa „was die Wichtigkeit unterstreicht“ | ein eigener Satz mit einer konkreten Aussage oder nichts |
