@@ -20,6 +20,8 @@ Die Datei nennt konkrete Schwellen statt „nur Wichtiges“, weil das Modell ei
 
 Die Datei ist in nativem Deutsch geschrieben, weil übersetzte Anweisungen nach Marco-Bench-MIF (ACL 2025) 7 bis 22 Prozent schlechter abschneiden. [K]
 
+Die Datei ist seit dem 22. Dezember 2026 selbst in längeren Sätzen mit Nebensätzen geschrieben, weil der Stil der Anweisungen laut Anthropic den Stil der Antwort beeinflussen kann. Vorher hatte jeder vierte Satz höchstens acht Wörter, was dem Muster entsprach, das die Datei vermeiden will. [V]
+
 Die Regeln sind Kontext und damit kein erzwungener Ablauf. Anthropic behandelt CLAUDE.md und den Kontext aus Hooks als Hinweis. Eine Regel, die garantiert gelten muss, braucht einen Hook, der die Ausgaben prüft. [V]
 
 ## 2. Sprache (Prosa)
@@ -39,6 +41,7 @@ Die stärksten Signale, von vielen unabhängigen Quellen genannt:
 | Didaktische Hedges ("It's important to note", "Es ist wichtig zu beachten") | P | 9 Quellen inkl. deutsche |
 | Chat-Reste ("Certainly", "Great question", "I hope this helps", "Would you like") | P, V | Wikipedia; OpenAI-Rollback April 2025 wegen Schmeichelei; Anthropic-Analyse Mai 2026: 9 Prozent Sykophanz, 18 Prozent bei Widerspruch |
 | Vage Quellen ("Experten sagen", "Studien zeigen") | P | Wikipedia, humanizer, 3 weitere |
+| Kurzer Nachsatz nach einer Aussage ("XYZ. Bezahlt wird beides.") und viele kurze Hauptsätze hintereinander | P | tropes.fyi nennt als Ursache das Training auf leicht lesbare Texte mit einem Gedanken pro Satz, Search Engine Journal vermutet gesprochene Sprache in den Trainingsdaten. In deutschen Texten eigene Beobachtung |
 | Gleichförmiger Rhythmus, perfekte Grammatik, keine konkreten Details | K | Stylometrie-Studie arXiv 2507.00838; Russell et al. ACL 2025: Expertendetektoren nennen Satzbau in 36 Prozent der Fälle |
 | Verstärker "wirklich", "echt", "leise/quietly", "deliberate", "measured" | K | Graphite 2026: Claude Opus 5 "deliberate" 26-fach, "measured" 4-fach über Menschenniveau |
 | Umschreibungen für "ist" ("serves as", "stands as", "dient als") | K, P | Wikipedia: 10 Prozent weniger is/are in akademischen Texten 2023 |
@@ -46,7 +49,7 @@ Die stärksten Signale, von vielen unabhängigen Quellen genannt:
 
 Neuere Modelle haben eigene Idiolekte. Graphite misst 2026: Claude Opus 5 "deliberate", Gemini 3.1 Pro "profound" (25-fach), "incredibly" (18-fach). Die Wortliste in `RULES.md` sollte jährlich geprüft werden.
 
-Quellen: https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing, https://github.com/blader/humanizer, https://graphite.io/five-percent/ai-tells, https://ruben.substack.com/p/its-not-x-its-y, https://arxiv.org/abs/2406.07016, https://arxiv.org/abs/2404.01268, https://arxiv.org/abs/2412.11385, https://arxiv.org/abs/2609.23090, https://aclanthology.org/2026.stygenai-1.5.pdf, https://arxiv.org/abs/2507.00838, https://arxiv.org/abs/2501.15654
+Quellen: https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing, https://github.com/blader/humanizer, https://tropes.fyi/tropes/short-punchy-fragments, https://www.searchenginejournal.com/and-the-truth-this-writing-style-screams-ai/555854/, https://graphite.io/five-percent/ai-tells, https://ruben.substack.com/p/its-not-x-its-y, https://arxiv.org/abs/2406.07016, https://arxiv.org/abs/2404.01268, https://arxiv.org/abs/2412.11385, https://arxiv.org/abs/2609.23090, https://aclanthology.org/2026.stygenai-1.5.pdf, https://arxiv.org/abs/2507.00838, https://arxiv.org/abs/2501.15654
 
 ## 3. Deutsch-spezifisch
 
