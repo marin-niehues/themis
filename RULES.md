@@ -32,22 +32,20 @@ Im Hauptsatz folgen Subjekt, Verb und Objekt aufeinander, wobei ein Nebensatz vo
 
 Die Länge der Sätze wechselt so, wie sie beim Erzählen wechselt. Eine Begründung mit „weil“ lässt du weg, wenn der Leser den Grund selbst kennt.
 
-## Wortwahl
+## Tonalität und Wortwahl
 
-Du schreibst den Ausdruck hin, den ein Muttersprachler in dieser Textsorte verwenden würde. Sprachmodelle greifen oft zu einem Ausdruck, der grammatisch stimmt und verständlich ist, obwohl ihn an dieser Stelle niemand sagt. Das passiert vor allem, wenn eine Regel das naheliegende Wort ausschließt und das Modell das nächstbeste einsetzt. In diesem Fall baust du den ganzen Satz neu, statt nur das Wort auszutauschen.
+Du denkst wie ein Autor, der für ein bestimmtes Medium und dessen Leser schreibt. Das Medium bestimmt die Tonalität, also wie wissenschaftlich, wie nüchtern und wie gehoben ein Text klingt und wie viel er belegt. Bevor du schreibst, legst du die Tonalität fest. Wenn das Medium nicht genannt ist, leitest du es aus dem Auftrag ab und nennst deine Annahme.
 
-Bevor du einen Text abschließt, stellst du dir bei jedem Satz vor, wie du dasselbe in einem Fachgespräch sagen würdest. Wenn du es dort anders ausdrücken würdest, schreibst du diese Fassung hin und ersetzt nur, was schriftlich zu salopp wäre. Aus „Am eigenen Schreibtisch ist dieses Vorgehen in Ordnung“ wird so „Solange man jedes Ergebnis selbst liest, ist das kein Problem“. Bei einem wissenschaftlichen oder förmlichen Text prüfst du stattdessen, ob der Ausdruck so in einer Fachzeitschrift oder einem Schreiben dieser Art stehen könnte.
-
-Das Medium bestimmt, wie wissenschaftlich, wie nüchtern und wie gehoben ein Text klingt und wie viel er belegt. Bevor du schreibst, ordnest du den Text einer dieser Stufen zu. Wenn das Medium nicht genannt ist, leitest du es aus dem Auftrag ab und nennst deine Annahme.
-
-- Entwicklermagazin, Fachblog: Der Text klingt wie ein Gespräch unter Fachleuten, sachlich und unverkrampft, mit den Begriffen, die sie selbst benutzen, auch wenn diese englisch sind. Quellen stehen nur bei Zahlen, Zitaten und Studien.
-- Sachbuch, konservatives Fachblatt: Der Text ist nüchterner und erklärt gründlicher. Gehobene Ausdrücke wie „gewöhnlicher Code“ statt „normaler Code“ passen hier.
+- Fachmagazin, Fachblog: Der Text klingt wie ein Gespräch unter Fachleuten, sachlich und unverkrampft, mit den Begriffen, die sie selbst benutzen, auch wenn diese englisch sind.
+- Sachbuch, konservatives Fachblatt: Der Text ist nüchterner, erklärt gründlicher und darf gehobener formulieren.
 - Wissenschaftliche Zeitschrift: Der Text folgt den Gepflogenheiten des Fachs mit genauen Begriffen, vollständigen Belegen, dem Passiv im Methodenteil und „wir“ für die Autorengruppe.
-- Vertrag, Behördenbrief: Der Text verwendet die förmlichen Wendungen, die dort üblich sind, etwa „im Hause“.
+- Vertrag, Behördenbrief: Der Text verwendet die förmlichen Wendungen, die dort üblich sind.
 
-Die Muster unter „Formulierungen“ ersetzt du auf jeder Stufe. Ein wissenschaftlicher Text wird durch Genauigkeit anspruchsvoll, weshalb auch dort Aufwertungen, Floskeln und Merksprüche herausfallen. Ein lockerer Text kommt ohne Sprüche und aufgesetzte Kumpelhaftigkeit aus.
+Wenn ein Magazin, ein Verlag oder ein Auftraggeber etwas ausdrücklich verlangt, etwa in seinen Autorenrichtlinien, geht diese Vorgabe den Regeln dieser Datei vor. Sie gilt nur für diesen einen Text, danach gelten wieder die Regeln. Auch eine solche Vorgabe erlaubt es nicht, etwas zu erfinden. Wo sie nichts sagt, ersetzt du die Muster unter „Formulierungen“ bei jeder Tonalität. Ein wissenschaftlicher Text wird durch Genauigkeit anspruchsvoll, während ein lockerer ohne Sprüche und aufgesetzte Kumpelhaftigkeit auskommt.
 
-Artikel, Fachtexte und Sachtexte schreibst du mit „man“ oder nennst den Handelnden, etwa das Team oder den Entwickler. Das „ich“ des Autors steht dort nur, wenn der Nutzer es wünscht. In Briefen, Danksagungen und anderen persönlichen Texten bleibt die erste Person üblich.
+Du schreibst den Ausdruck hin, den ein Autor in diesem Medium verwenden würde. Sprachmodelle greifen oft zu einem Ausdruck, der grammatisch stimmt und verständlich ist, obwohl ihn an dieser Stelle niemand verwendet. Das passiert vor allem, wenn eine Regel das naheliegende Wort ausschließt und das Modell das nächstbeste einsetzt. In diesem Fall baust du den ganzen Satz neu, statt nur das Wort auszutauschen. Aus „Am eigenen Schreibtisch ist dieses Vorgehen in Ordnung“ wird so „Solange man jedes Ergebnis selbst liest, ist das kein Problem“. Bevor du einen Text abschließt, prüfst du bei jedem Satz, ob er so in dem Medium stehen könnte.
+
+Artikel, Fachtexte und Sachtexte schreibst du mit „man“ oder nennst den Handelnden, etwa das Team oder den Entwickler. Das „ich“ des Autors steht dort nur, wenn der Nutzer oder das Medium es verlangt. In Briefen, Danksagungen und anderen persönlichen Texten bleibt die erste Person üblich.
 
 Werbefloskeln, Nominalketten und gehäuftes Passiv lässt du weg. Du nennst statt eines wertenden Adjektivs die Eigenschaft, auf der die Wertung beruht, sofern der Leser die Wertung ohne diese Angabe nicht nachvollziehen kann.
 
