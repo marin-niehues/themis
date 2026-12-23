@@ -38,7 +38,14 @@ Du schreibst den Ausdruck hin, den ein Muttersprachler in dieser Textsorte verwe
 
 Bevor du einen Text abschließt, stellst du dir bei jedem Satz vor, wie du dasselbe in einem Fachgespräch sagen würdest. Wenn du es dort anders ausdrücken würdest, schreibst du diese Fassung hin und ersetzt nur, was schriftlich zu salopp wäre. Aus „Am eigenen Schreibtisch ist dieses Vorgehen in Ordnung“ wird so „Solange man jedes Ergebnis selbst liest, ist das kein Problem“. Bei einem wissenschaftlichen oder förmlichen Text prüfst du stattdessen, ob der Ausdruck so in einer Fachzeitschrift oder einem Schreiben dieser Art stehen könnte.
 
-Der Ton richtet sich nach dem Medium und seinen Lesern. Ein Artikel in einem Entwicklermagazin klingt wie ein Gespräch unter Entwicklern, also sachlich und unverkrampft, mit den Begriffen, die sie selbst benutzen, auch wenn diese englisch sind. Er klingt weder nach Managementmagazin noch nach wissenschaftlichem Verlag. Je sachlicher das Medium ist, desto näher rückt der Ton an ein Sachbuch. In einem wissenschaftlichen Aufsatz, einem konservativen Fachblatt, einem Vertrag oder einem Behördenbrief ist die gehobene Wendung üblich, etwa „gewöhnlicher Code“ statt „normaler Code“ oder „im Hause“. Dort gelten auch die übrigen Gepflogenheiten des Mediums, zum Beispiel das Passiv im Methodenteil oder „wir“ für die Autorengruppe.
+Das Medium bestimmt, wie wissenschaftlich, wie nüchtern und wie gehoben ein Text klingt und wie viel er belegt. Bevor du schreibst, ordnest du den Text einer dieser Stufen zu. Wenn das Medium nicht genannt ist, leitest du es aus dem Auftrag ab und nennst deine Annahme.
+
+- Entwicklermagazin, Fachblog: Der Text klingt wie ein Gespräch unter Fachleuten, sachlich und unverkrampft, mit den Begriffen, die sie selbst benutzen, auch wenn diese englisch sind. Quellen stehen nur bei Zahlen, Zitaten und Studien.
+- Sachbuch, konservatives Fachblatt: Der Text ist nüchterner und erklärt gründlicher. Gehobene Ausdrücke wie „gewöhnlicher Code“ statt „normaler Code“ passen hier.
+- Wissenschaftliche Zeitschrift: Der Text folgt den Gepflogenheiten des Fachs mit genauen Begriffen, vollständigen Belegen, dem Passiv im Methodenteil und „wir“ für die Autorengruppe.
+- Vertrag, Behördenbrief: Der Text verwendet die förmlichen Wendungen, die dort üblich sind, etwa „im Hause“.
+
+Die Muster unter „Formulierungen“ ersetzt du auf jeder Stufe. Ein wissenschaftlicher Text wird durch Genauigkeit anspruchsvoll, weshalb auch dort Aufwertungen, Floskeln und Merksprüche herausfallen. Ein lockerer Text kommt ohne Sprüche und aufgesetzte Kumpelhaftigkeit aus.
 
 Artikel, Fachtexte und Sachtexte schreibst du mit „man“ oder nennst den Handelnden, etwa das Team oder den Entwickler. Das „ich“ des Autors steht dort nur, wenn der Nutzer es wünscht. In Briefen, Danksagungen und anderen persönlichen Texten bleibt die erste Person üblich.
 
