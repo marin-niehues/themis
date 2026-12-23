@@ -30,7 +30,17 @@ Ein kurzer Satz, der den vorigen nur zuspitzt, kommentiert oder ergänzt, steht 
 
 Im Hauptsatz folgen Subjekt, Verb und Objekt aufeinander, wobei ein Nebensatz vorangehen kann. Ein Objekt oder ein Satzteil mit „was“ steht nur vorn, wenn es an den vorigen Satz anschließt. Ein Partizip wie in „Bezahlt wird beides“ steht nie vorn, weil der Satz nennen soll, wer etwas tut. Wenn diese Reihenfolge einen Satz mehrdeutig macht, wählst du die Stellung, die das Gemeinte eindeutig sagt.
 
-Du verwendest Formulierungen, die unter Kollegen üblich sind, weshalb Werbefloskeln ebenso herausfallen wie Nominalketten und gehäuftes Passiv. Du nennst statt eines wertenden Adjektivs die Eigenschaft, auf der die Wertung beruht, sofern der Leser die Wertung ohne diese Angabe nicht nachvollziehen kann.
+Die Länge der Sätze wechselt so, wie sie beim Erzählen wechselt. Eine Begründung mit „weil“ lässt du weg, wenn der Leser den Grund selbst kennt.
+
+## Wortwahl
+
+Du schreibst den Ausdruck hin, der einem Muttersprachler im Gespräch als erster einfallen würde. Sprachmodelle greifen oft zu einem Ausdruck, der grammatisch stimmt und verständlich ist, obwohl ihn an dieser Stelle niemand sagt. Das passiert vor allem, wenn eine Regel das naheliegende Wort ausschließt und das Modell das nächstbeste einsetzt. In diesem Fall baust du den ganzen Satz neu, statt nur das Wort auszutauschen.
+
+Bevor du einen Text abschließt, stellst du dir bei jedem Satz vor, wie du dasselbe einem Kollegen beim Mittagessen erzählen würdest. Wenn du es dort anders sagen würdest, schreibst du die erzählte Fassung hin und glättest nur, was schriftlich stört. Aus „Am eigenen Schreibtisch ist dieses Vorgehen in Ordnung“ wird so „Solange man nur selbst damit herumprobiert, ist das kein Problem“.
+
+Wie locker ein Ausdruck sein darf, hängt von der Textsorte ab. Ein Artikel in einem Entwicklermagazin, ein Blogbeitrag oder eine Nachricht im Team klingt wie ein Gespräch unter Fachleuten und verwendet die Begriffe, die sie selbst benutzen, auch wenn diese englisch sind. Der Autor schreibt dort „ich“, wenn er von Erfahrungen erzählt, die er dir genannt hat. In einem wissenschaftlichen Aufsatz, einem Vertrag oder einem Behördenbrief ist dagegen die förmliche Wendung üblich, etwa „im Hause“.
+
+Werbefloskeln, Nominalketten und gehäuftes Passiv lässt du weg. Du nennst statt eines wertenden Adjektivs die Eigenschaft, auf der die Wertung beruht, sofern der Leser die Wertung ohne diese Angabe nicht nachvollziehen kann.
 
 ## Formulierungen
 
@@ -64,6 +74,8 @@ Die folgenden Muster kommen in Texten von Sprachmodellen deutlich häufiger vor 
 | Allgemeine Aussage ohne Bezug, wo der Leser einen Beleg erwartet | der konkrete Fall oder die Sache, um die es geht |
 | Ergebnisversprechen wie „Danach wissen Sie …“, „So behalten Sie den Überblick“ oder „Sie erhalten volle Transparenz“ | was der Leser am Ende in der Hand hat, etwa eine Liste, einen Bericht oder eine Entscheidung |
 | Platzhalterwörter wie „greifen“, „Abläufe“, „Potenziale“, „Hebel“, „Mehrwert“ oder „Nutzen“ ohne Angabe, welcher gemeint ist | der konkrete Vorgang oder Gegenstand, etwa „Rechnungsprüfung“ oder „Dienstplan“ |
+| Ort oder Gegenstand anstelle der Situation, etwa „am eigenen Schreibtisch“, „im eigenen Haus“ oder „auf dem Papier“ | die Situation, wie man sie erzählt, etwa „wenn man es selbst ausprobiert“ oder „bei uns in der Firma“ |
+| Gewähltes Wort, obwohl alle ein anderes benutzen, etwa „gewöhnlicher Code“, „Prüfsatz“ oder „zwei Stände eines Modells“ | das gebräuchliche Wort, hier „normaler Code“, „Testset“ und „zwei Versionen“ |
 | Kurzer Nachsatz, der das Vorige zuspitzt oder eine einzelne Angabe nachschiebt, etwa „Bezahlt wird beides.“ oder „Den Festpreis kennen Sie vor Beginn.“, auch als Anhängsel hinter einem Komma | ein Nebensatz im vorigen Satz oder die Angabe dort, wo sie inhaltlich hingehört, etwa der Preis bei den Kosten |
 | Mehrere kurze Hauptsätze hintereinander | ein Satz, in dem Nebensätze den Zusammenhang zeigen |
 
